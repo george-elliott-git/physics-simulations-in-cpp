@@ -1,0 +1,6 @@
+# Ignore build folder
+build/
+*.o
+*.exe
+*.out
+
